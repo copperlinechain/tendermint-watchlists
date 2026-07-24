@@ -1,0 +1,18 @@
+chain_id: copperline-devnet-4
+seeds:
+  - id: 4b2c1e9a7d3f6a8c0e5b7d9f1a3c5e7b9d1f3a5c
+    host: seed1.devnet.copperline.internal
+    port: 26656
+    last_seen: 2026-11-27
+persistent_peers:
+  - id: a1c3e5f7b9d1f3a5c7e9b1d3f5a7c9e1b3d5f7a9
+    host: sentry-eu-1.devnet.copperline.internal
+    port: 26656
+    last_seen: 2026-12-02
+  - id: c9e1b3d5f7a9c1e3b5d7f9a1c3e5b7d9f1a3c5e7
+    host: sentry-ap-1.devnet.copperline.internal
+    port: 26656
+    last_seen: 2026-12-03
+rpc:
+  - http://rpc-eu-1.devnet.copperline.internal:26657
+  - http://rpc-ap-1.devnet.copperline.internal:26657

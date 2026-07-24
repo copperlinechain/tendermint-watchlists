@@ -1,0 +1,8 @@
+- source_labels: [__address__]
+  regex: '(.*)\.devnet\.copperline\.internal.*'
+  target_label: chain
+  replacement: copperline-devnet-4
+- source_labels: [instance]
+  regex: 'sentry-(.*)'
+  target_label: role
+  replacement: sentry-$1
